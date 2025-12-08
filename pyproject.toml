@@ -1,0 +1,21 @@
+[project]
+name = "splatmap"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "geopandas>=1.1.1",
+    "jaxtyping>=0.3.3",
+    "ninja>=1.13.0",
+    "numpy<2",
+    "packaging>=25.0",
+    "rasterio>=1.4.3",
+    "requests>=2.32.5",
+    "rich>=14.2.0",
+    "scipy>=1.15.3",
+    "sentinelsat>=1.2.1",
+    "setuptools>=80.9.0",
+    "tyro>=0.9.35",
+    "xmltodict>=1.0.2",
+]
