@@ -10,7 +10,7 @@ USERNAME = 'petedonhurley@gmail.com'
 PASSWORD = 'M9$==LXeh=eJE=r'
 
 # Same ROI and Dates
-ROI_BBOX = [0.15, 50.774, 0.21, 50.794]  # (min_lon, min_lat, max_lon, max_lat)
+ROI_BBOX = [0.10322993470157649,50.75644860773861,0.21181556110448174,50.82204416145316]  # (min_lon, min_lat, max_lon, max_lat)
 DATE_START = "2024-06-01T00:00:00.000Z"
 DATE_END = "2024-07-01T00:00:00.000Z"
 DOWNLOAD_FOLDER = "./raw_satellite_data"

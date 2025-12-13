@@ -26,7 +26,7 @@ os.makedirs(PROCESSED_DIR, exist_ok=True)
 
 # *** IMPORTANT: MUST MATCH YOUR DOWNLOAD ROI ***
 # Format: (min_lon, min_lat, max_lon, max_lat)
-target_roi = (0.15, 50.774, 0.21, 50.794)
+target_roi = (0.1394,50.78417,0.169364,50.80915)
 
 # --- HELPER: ROBUST WINDOW CALCULATION ---
 def get_crop_window(src, roi_latlon):
